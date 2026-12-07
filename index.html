@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+    <script src="js/script.js" defer></script> <!--defer taken from here: https://www.w3schools.com/tags/att_script_defer.asp -->
+    <title>Books I've Read Recently</title>
+
+</head>
+
+<body>
+    <header>
+        <a class="skip" href="#main">Skip to Main Content</a>
+        <div class="header-container">
+            <h1>Tuyara's Bookshelf</h1>
+
+            <ul>
+                <li class="active" data-filter="all">All reads</li>
+                <li data-filter="past">Past reads</li>
+                <li data-filter="current">Current reads</li>
+            </ul>
+        </div>
+    </header>
+
+    <main id="main">
+        <div id="ladybug">
+            <img src="assets/edited/ladybug.png" alt="Red ladybug with black spots and veined black wings spread wide.">
+        </div>
+
+        <div class="bookshelf">
+            <article class="book" data-status="current">
+                <div class="cover" tabindex="0">
+                    <img src="assets/book-covers/circe.jpg" alt="Circe">
+                </div>
+                <section class="review" tabindex="0">
+                    <h2>Circe</h2>
+                    <p class="author">by Madelline Miller</p>
+                    <p>Beautifully written, all the greek stories I've heard of are very well integrated into the overall storyline. First 1/3 of the book I was worried about Circe, but she eventually grows to realize her powers and autonomy. Very empowering.</p>
+                </section>
+            </article>
+
+            <article class="book" data-status="current">
+                <div class="cover" tabindex="0">
+                    <img src="assets/book-covers/the-creative-act.jpg" alt="The Creative Act: A Way of Being">
+                </div>
+                <section class="review" tabindex="0">
+                    <h2>The Creative Act</h2>
+                    <p class="author">by Rick Rubin</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                </section>
+            </article>
+
+            <article class="plant" tabindex="0" data-status="current">
+                <img src="assets/edited/snail-pot.png" alt="Green leafy plant growing in a rustic brown ceramic planter shaped like a snail">
+            </article>
+
+            <article class="big-trinket" tabindex="0" data-status="past">
+                <img src="assets/edited/vitage_frame.png" alt="Framed photo of me and my sister. I have long ginger hair and I am wearing glasses with a black leather jacket, my sister has long brown hair and is wearing a pink top. The frame is an ornate burgundy and gold antique frame against a textured tan wall">
+            </article>
+
+            <article class="book" data-status="past">
+                <div class="cover" tabindex="0">
+                    <img src="assets/book-covers/crime-and-punishment.jpg" alt="Crime and Punishment by Fyodor Dostoevsky">
+                </div>
+                <section class="review" tabindex="0">
+                    <h2>Crime and Punishment</h2>
+                    <p class="author">by Fyodor Dostoevsky</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                </section>
+            </article>
+
+            <article class="plant" tabindex="0" data-status="past">
+                <img src="assets/edited/teapot-plant.png" alt="Small snake plant with green, pointed leaves in a cream ceramic teapot decorated with pink roses">
+            </article>
+
+            <article class="book" data-status="past">
+                <div class="cover" tabindex="0">
+                    <img src="assets/book-covers/untamed.jpg" alt="Untamed by Glennon Doyle">
+                </div>
+                <section class="review" tabindex="0">
+                    <h2>Untamed</h2>
+                    <p class="author">by Glennon Doyle</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                </section>
+            </article>
+
+            <article class="book" data-status="past">
+                <div class="cover" tabindex="0">
+                    <img src="assets/book-covers/myth-of-normal.jpg" alt="The Myth of Normal: Trauma, Illness, and Healing in a Toxic Culture by Gabor Maté">
+                </div>
+                <section class="review" tabindex="0">
+                    <h2>The Myth of Normal</h2>
+                    <p class="author">by Gabor Maté</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                </section>
+            </article>
+
+            <article class="big-trinket" tabindex="0" data-status="current">
+                <img src="assets/edited/book-stack.png" alt="A stack of seven vintage books tied together with a thin cord.">
+            </article>
+
+            <article class="small-trinket" tabindex="0" data-status="past">
+                <img src="assets/edited/calcifer-candle.png" alt="A small handle holder shaped like a pan on a fire. The fire is reminiscent of Calcifer from Howl's Moving Castle.">
+            </article>
+
+            <article class="book" data-status="past">
+                <div class="cover" tabindex="0">
+                    <img src="assets/book-covers/the-four-agreements.jpg" alt="The Four Agreements: A Practical Guide to Personal Freedom by Don Miguel Ruiz">
+                </div>
+                <section class="review" tabindex="0">
+                    <h2>The Four Agreements</h2>
+                    <p class="author">by Don Miguel Ruiz</p>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                </section>
+            </article>
+
+        </div>
+    </main>
+
+    <footer>
+    <p>Tuyara Chinbat</p>
+    <p>Winter 2026</p>
+    </footer>
+</body>
+
+</html>
