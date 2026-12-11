@@ -10,7 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
 
     <script src="js/script.js" defer></script> <!--defer taken from here: https://www.w3schools.com/tags/att_script_defer.asp -->
-    <title>Books I've Read Recently</title>
+    <title>Books I've Read in the Last 2 Years</title>
 
 </head>
 
@@ -18,12 +18,12 @@
     <header>
         <a class="skip" href="#main">Skip to Main Content</a>
         <div class="header-container">
-            <h1>Tuyara's Bookshelf</h1>
+            <h1 tabindex="0">Tuyara's Bookshelf</h1>
 
             <ul>
-                <li class="active" data-filter="all">All reads</li>
-                <li data-filter="past">Past reads</li>
-                <li data-filter="current">Current reads</li>
+                <li class="active" tabindex="0" data-filter="all">All reads</li>
+                <li tabindex="0" data-filter="past">Past reads</li>
+                <li tabindex="0" data-filter="current">Current reads</li>
             </ul>
         </div>
     </header>
@@ -36,23 +36,23 @@
         <div class="bookshelf">
             <article class="book" data-status="current">
                 <div class="cover" tabindex="0">
-                    <img src="assets/book-covers/circe.jpg" alt="Circe">
+                    <img src="assets/book-covers/circe.jpg" alt="Circe by Madelline Miller">
                 </div>
                 <section class="review" tabindex="0">
                     <h2>Circe</h2>
                     <p class="author">by Madelline Miller</p>
-                    <p>Beautifully written, all the greek stories I've heard of are very well integrated into the overall storyline. First 1/3 of the book I was worried about Circe, but she eventually grows to realize her powers and autonomy. Very empowering.</p>
+                    <p>Beautifully written, all the greek stories I've heard of are intentionally and creatively integrated into the overall storyline. First 1/3 of the book I was worried for Circe, but she eventually grows to realize her powers and autonomy. Very empowering.</p>
                 </section>
             </article>
 
             <article class="book" data-status="current">
                 <div class="cover" tabindex="0">
-                    <img src="assets/book-covers/the-creative-act.jpg" alt="The Creative Act: A Way of Being">
+                    <img src="assets/book-covers/the-creative-act.jpg" alt="The Creative Act: A Way of Being by Rick Rubin">
                 </div>
                 <section class="review" tabindex="0">
                     <h2>The Creative Act</h2>
                     <p class="author">by Rick Rubin</p>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    <p>Rick is the Red Hot Chili Peppers' producer, so I was really interested in hearing about his creative process when creating music. He describes creativity as a mindset, a way of living rather than just making art. He talks about a higher source of creativity that you tune into through your intuition and not caring about other's opinions. It was really inspiring and empowering to read, but I think as a UX designer, some of his takes were not applicable. For example, I think being in UX, we have to care about other's opinions, especially our users.</p>
                 </section>
             </article>
 
@@ -60,8 +60,19 @@
                 <img src="assets/edited/snail-pot.png" alt="Green leafy plant growing in a rustic brown ceramic planter shaped like a snail">
             </article>
 
+            <article class="book" data-status="current">
+                <div class="cover" tabindex="0">
+                    <img src="assets/book-covers/of-human-freedom.jpg" alt="Of Human Freedom by Epictetus">
+                </div>
+                <section class="review" tabindex="0">
+                    <h2>Of Human Freedom</h2>
+                    <p class="author">by Epictetus</p>
+                    <p>I became interested in what philosophy has to say after reading a bunch of spiritual books, so I found this one from booktok as recommended for philosophy beginners and began reading. Honestly, I find it so interesting that there are so many overlaps in philosiphy and ancient wisdom/spirituality. Epictetus describes freedom as a state of mental liberty, where you are unaffected by things out of your control like others' reactions, which is exactly what almost all of the spiritual books I've read talk about.</p>
+                </section>
+            </article>
+
             <article class="big-trinket" tabindex="0" data-status="past">
-                <img src="assets/edited/vitage_frame.png" alt="Framed photo of me and my sister. I have long ginger hair and I am wearing glasses with a black leather jacket, my sister has long brown hair and is wearing a pink top. The frame is an ornate burgundy and gold antique frame against a textured tan wall">
+                <img src="assets/edited/vitage_frame.png" alt="Framed photo of me and my sister. I have long ginger hair and my sister has long brown hair.">
             </article>
 
             <article class="book" data-status="past">
@@ -71,7 +82,18 @@
                 <section class="review" tabindex="0">
                     <h2>Crime and Punishment</h2>
                     <p class="author">by Fyodor Dostoevsky</p>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    <p>I had high expectations coming in because people rave about Dostoevsky but... I couldn't finish the book. I think it was just really depressing to read, and the storyline was progressing too slow to my liking. I understand that the details are what really makes you immersed into the character's thoughts, but as he starts to mentally unravel I just find it really sad. I am an overthinker too who talks far too much in her head, and I try and stay away from anything negative that I didn't really enjoy this.</p>
+                </section>
+            </article>
+
+            <article class="book" data-status="past">
+                <div class="cover" tabindex="0">
+                    <img src="assets/book-covers/gifts-of-imperfection.png" alt="The Gifts of Imperfection by Brené Brown">
+                </div>
+                <section class="review" tabindex="0">
+                    <h2>The Gifts of Imperfection</h2>
+                    <p class="author">by Brené Brown</p>
+                    <p>Brené Brown says in order to live a "wholehearted" life you have to embrace vulnerability, self-compassion, and authentic relationships over chasing perfection and validation. She says that worthiness comes from within, not from outside achievements. It was just okay, the messages were quite repetitive of what I've read before. This is the point where I became bored of spiritual/self-improvement books.</p>
                 </section>
             </article>
 
@@ -81,23 +103,12 @@
 
             <article class="book" data-status="past">
                 <div class="cover" tabindex="0">
-                    <img src="assets/book-covers/untamed.jpg" alt="Untamed by Glennon Doyle">
-                </div>
-                <section class="review" tabindex="0">
-                    <h2>Untamed</h2>
-                    <p class="author">by Glennon Doyle</p>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-                </section>
-            </article>
-
-            <article class="book" data-status="past">
-                <div class="cover" tabindex="0">
                     <img src="assets/book-covers/myth-of-normal.jpg" alt="The Myth of Normal: Trauma, Illness, and Healing in a Toxic Culture by Gabor Maté">
                 </div>
                 <section class="review" tabindex="0">
                     <h2>The Myth of Normal</h2>
                     <p class="author">by Gabor Maté</p>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    <p>Gabor Maté talks about the faults in the current medical system where the illness is considered separately from the whole human being with the illness. He talks about how suppressing yourself and handling lots of stress constantly can wear down your body and mind, and how it is linked to the illness some people contract. Lots of personal reflections of people with autoimmune diseases, and it's really interesting to read about how they talk about their illness as a wake-up call or a teacher of sorts.</p>
                 </section>
             </article>
 
@@ -106,7 +117,7 @@
             </article>
 
             <article class="small-trinket" tabindex="0" data-status="past">
-                <img src="assets/edited/calcifer-candle.png" alt="A small handle holder shaped like a pan on a fire. The fire is reminiscent of Calcifer from Howl's Moving Castle.">
+                <img src="assets/edited/calcifer-candle.png" alt="A small handle holder shaped like a pan on Calcipher from Howl's Moving Castle, who is a fire.">
             </article>
 
             <article class="book" data-status="past">
@@ -116,14 +127,47 @@
                 <section class="review" tabindex="0">
                     <h2>The Four Agreements</h2>
                     <p class="author">by Don Miguel Ruiz</p>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    <p>I always feel like the revelations science makes, ancient wisdom already knew. This book is about ancient Toltec wisdom and it goes over the four agreements you must make with yourself to live a happy life. My favorite was "Don't take anything personally".</p>
+                </section>
+            </article>
+
+            <article class="book" data-status="past">
+                <div class="cover" tabindex="0">
+                    <img src="assets/book-covers/untethered-soul.jpg" alt="The Untethered Soul: The Journey Beyond Yourself by Michael Alan Singer">
+                </div>
+                <section class="review" tabindex="0">
+                    <h2>The Untethered Soul</h2>
+                    <p class="author">by Michael Alan Singer</p>
+                    <p>This is another spiritual book that teaches you methods to become free from your thoughts. This one didn't really affect me as much as the others because at this point I had already kind of knew what the message would be especially after reading the Power of Now, but Michael also goes over ways to free yourself from the constant chatter in your head and clarifies that you are not your thoughts, and you actually have a choice to believe or not believe the thoughts you have.</p>
+                </section>
+            </article>
+
+            <article class="book" data-status="past">
+                <div class="cover" tabindex="0">
+                    <img src="assets/book-covers/power-of-now.jpg" alt="The Power of Now: A Guide to Spiritual Enlightenment by Eckhart Tolle">
+                </div>
+                <section class="review" tabindex="0">
+                    <h2>The Power of Now</h2>
+                    <p class="author">by Eckhart Tolle</p>
+                    <p>This is one of the books my spiritual friends recommended me and it really helped me pull through a hard time. Overall, I would say that this book is worth reading during this point in age where we are always in the go-go-go mindset. It teaches a mindset to to stay grounded in the present moment, noticing all the little things the now has to offer instead of being swept away in the anxieties of yesterday and tomorrow.</p>
+                </section>
+            </article>
+            
+            <article class="book" data-status="past">
+                <div class="cover" tabindex="0">
+                    <img src="assets/book-covers/untamed.jpg" alt="Untamed by Glennon Doyle">
+                </div>
+                <section class="review" tabindex="0">
+                    <h2>Untamed</h2>
+                    <p class="author">by Glennon Doyle</p>
+                    <p>I loved reading about Glennon's life story and how she finally decided to live the way she wanted without caring what other people would think. It made me reflect on how I was living my life, how I wanted to live, and how I can make changes.</p>
                 </section>
             </article>
 
         </div>
     </main>
 
-    <footer>
+    <footer tabindex="0">
     <p>Tuyara Chinbat</p>
     <p>Winter 2026</p>
     </footer>
